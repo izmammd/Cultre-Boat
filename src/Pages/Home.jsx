@@ -1,8 +1,5 @@
 import { useState } from "react"
 import "../Component/Style/home.css"
-// import Brand from "../assets/brand.avif";
-// import Design from "../assets/design1.webp"
-// import Social from "../assets/social.jpg";
 
 export default function Home() {
 
