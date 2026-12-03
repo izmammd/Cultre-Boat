@@ -1,4 +1,4 @@
-.home-container{
+.home-container {
     min-height: 70vh;
     background-image: url("../../assets/header-Image.jpeg");
     background-size: cover;
@@ -6,7 +6,13 @@
     background-repeat: no-repeat;
 }
 
-.project-image-101{
+@media (max-width: 767px) {
+    .home-container {
+        min-height: 45vh;
+    }
+}
+
+.project-image-101 {
     min-height: 20vh;
     background-image: url("../../assets/brand2.webp");
     background-size: cover;
@@ -14,18 +20,18 @@
     background-repeat: no-repeat;
 }
 
-.project-image-102{
+.project-image-102 {
     min-height: 20vh;
     background-image: url("../../assets/design.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-} 
+}
 
-.project-image-103{
+.project-image-103 {
     min-height: 20vh;
     background-image: url("../../assets/social.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-} 
+}

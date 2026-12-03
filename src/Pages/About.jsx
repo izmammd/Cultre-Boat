@@ -44,14 +44,14 @@ export default function About() {
 
                         <div className="mt-md-0 px-3">
                             <h1 className="display-1 fw-bold">50+</h1>
-                            <p className="mt-md-0 fw-semibold">Happy Clients</p>
+                            <p className="mt-md-0 fw-semibold">Brand Served</p>
                         </div>
                         <div className="mt-md-0 px-3">
                             <h1 className="display-1 fw-bold">100+</h1>
                             <p className="mt-md-0 fw-semibold">Projects Delivered</p>
                         </div>
                         <div className="mt-md-0 px-3">
-                            <h1 className="display-1 fw-bold">5+</h1>
+                            <h1 className="display-1 fw-bold">10+</h1>
                             <p className="mt-md-0 fw-semibold">Year of Experience</p>
                         </div>
                     </div>

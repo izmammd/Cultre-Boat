@@ -25,21 +25,20 @@ export default function Home() {
                         DIGITAL CREATION
                     </h5>
 
-                    <h2 className="display-3 fw-bold text-white mb-4">EVERYBODY LOVES.
+                    <h2 className="display-3 fw-bold text-white mb-4">Bold Creavities -
                         <br />
-                        A GOOD STORY.
+                        a Creative agency
                         <br />
                         <span className="text-danger">
-                            WE LOVE TO BUILD THEM.
+                            for the bold people.
                         </span>
                     </h2>
                 </div>
 
                 <div className="row align-items-center mt-5 pt-4">
                     <div className="col-md-6">
-                        <p className="text-light fw-semibold fs-3">We create meaningful stories,
-                            <br />
-                            ideas and digital experiences.
+                        <p className="text-light fw-semibold fs-4">We create a bright and memorable projects that attract
+                            attention and create a positive image of your brand.
                         </p>
                     </div>
 
